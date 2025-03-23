@@ -83,5 +83,4 @@ Proven Use Cases: Ibex has been widely used in academic and industrial projects,
 
 - Memory Preloading: Ibex supports preloading IMEM and DMEM, aligning seamlessly with the workflow. The input program is loaded into these memories to initialize execution.  
 
-</br>  
-Document credit: [Auringzaib Sabir](https://github.com/AuringzaibSabir)
+Document credit: [Auringzaib Sabir](https://github.com/AuringzaibSabir)  
