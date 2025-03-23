@@ -81,6 +81,7 @@ Proven Use Cases: Ibex has been widely used in academic and industrial projects,
 
 - Signal Mapping: A YAML configuration file will define the specific signal names used by Ibex’s interface. This file enables dynamic mapping between the DUT and the testbench, reducing manual effort and enhancing reusability for other cores in the future.
 
-- Memory Preloading: Ibex supports preloading IMEM and DMEM, aligning seamlessly with the workflow. The input program is loaded into these memories to initialize execution.
+- Memory Preloading: Ibex supports preloading IMEM and DMEM, aligning seamlessly with the workflow. The input program is loaded into these memories to initialize execution.  
 
-Document credit: [Auringzaib Sabir](AuringzaibSabir)  
+</br>  
+Document credit: [Auringzaib Sabir](https://github.com/AuringzaibSabir)
