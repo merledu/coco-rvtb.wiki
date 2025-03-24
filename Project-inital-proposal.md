@@ -37,7 +37,7 @@ Solution: Generate separate binary files for both IMEM and DMEM to simplify prel
 
 - Implementing a Bus Protocol  
     Challenge: The DUT requires an interconnect that bridges it with the external memories. Since RISC-V cores may have unique bus protocols (e.g., Ibex), the testbench must support these.  
-    Solution: Implement a configurable bus interface for the testbench. For initial implementation, support the Ibex bus protocol. Additional protocols can be incrementally added later.
+    Solution: Implement a configurable bus interface for the testbench. For initial implementation, support the [Ibex](https://github.com/lowRISC/ibex) bus protocol. Additional protocols can be incrementally added later.
 
 - Connecting the DUT with Testbench Interconnect  
     Challenge: Signal mapping between the DUT's bus interface and the testbench's bus interface can vary across cores, adding complexity.  
