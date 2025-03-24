@@ -1,5 +1,5 @@
 ## Project Summary  
-The COCO-RVTB project is centered around developing a generic functional verification testbench. The testbench leverages the RISC-V Formal Interface (RVFI) to extract detailed data packets from the Device Under Test (DUT). These data packets are systematically compared against a reference model, Spike, to validate correct functionality.
+The COCO-RVTB project is centered around developing a generic functional verification testbench. The testbench leverages the [RISC-V Formal Interface](https://github.com/SymbioticEDA/riscv-formal/blob/master/docs/rvfi.md) (RVFI) to extract detailed data packets from the Device Under Test (DUT). These data packets are systematically compared against a reference model, Spike, to validate correct functionality.
 
 The goal is to design the testbench with flexibility and scalability so it can accommodate various RISC-V cores with minimal modifications. By utilizing RVFI for extracting verification information, COCO-RVTB aims to streamline the verification process and ensure consistency and accuracy in the outcomes.
 
